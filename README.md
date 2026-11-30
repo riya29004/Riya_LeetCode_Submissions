@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0227-basic-calculator-ii) |
@@ -162,4 +164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0209-minimum-size-subarray-sum) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
