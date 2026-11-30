@@ -4,11 +4,7 @@ class Solution {
         int n=nums.length-1;
         int end = n;
         int mid=-1;
-        // if(n%2==0){
-        //     mid = start+(end-start)/2;
-        // }else{
-        //     mid = (start+end)/2;
-        // }
+        
         while(start<=end){
             mid = start+(end-start)/2;
             if(nums[mid] == target){
