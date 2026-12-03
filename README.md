@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0349-intersection-of-two-arrays) |
+| [0523-continuous-subarray-sum](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0523-continuous-subarray-sum) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1512-number-of-good-pairs](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/1512-number-of-good-pairs) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0424-longest-repeating-character-replacement) |
+| [0523-continuous-subarray-sum](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0523-continuous-subarray-sum) |
 | [1512-number-of-good-pairs](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/1512-number-of-good-pairs) |
 | [1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers) |
 ## Two Pointers
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0227-basic-calculator-ii) |
+| [0523-continuous-subarray-sum](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0523-continuous-subarray-sum) |
 | [1512-number-of-good-pairs](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/1512-number-of-good-pairs) |
 | [1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers) |
 ## Matrix
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0303-range-sum-query-immutable) |
+| [0523-continuous-subarray-sum](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0523-continuous-subarray-sum) |
 ## Newton's Method
 |  |
 | ------- |
@@ -181,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0303-range-sum-query-immutable) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
