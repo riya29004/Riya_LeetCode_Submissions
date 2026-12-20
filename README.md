@@ -209,4 +209,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0401-binary-watch](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0401-binary-watch) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0401-binary-watch](https://github.com/riya29004/Riya_LeetCode_Submissions/tree/master/0401-binary-watch) |
 <!---LeetCode Topics End-->
